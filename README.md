@@ -35,6 +35,7 @@ A curated list of awesome tools for Physical AI: robot foundation models, learni
 - [robosuite](https://github.com/ARISE-Initiative/robosuite) - Modular simulation framework and benchmark for robot learning.
 - [Habitat Sim](https://github.com/facebookresearch/habitat-sim) - Flexible, high-performance 3D simulator for embodied AI research.
 - [Webots](https://github.com/cyberbotics/webots) - Open-source, cross-platform robot simulator with a large asset library.
+- [BotsTest AI Lab](https://ai.botstest.com/) - Zero-install browser embodied-AI and MuJoCo WASM workbench with 74 official robot models, 41 benchmarks, 18 VLA policy specs (ACT, SmolVLA, π0.5, RT-1-X), and an OXE/LeRobot/OpenPI lab.
 
 ## Benchmarks & Platforms
 
